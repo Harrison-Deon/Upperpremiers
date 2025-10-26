@@ -151,6 +151,7 @@
     @include('components.navbar')
     @include('components.heroSection')
     @include('components.services')
+    @include('components.store')
     @include('components.client')
     @include('components.convince')
     @include('components.about')
@@ -159,7 +160,7 @@
     @include('components.footer')
     @include('components.whatsapp-link')
     @include('components.ai')
-    @include('components.share', ['autoShow' => true, 'autoShowDelay' => 10])
+    @include('components.share')
     
     <script>
         // Loading screen

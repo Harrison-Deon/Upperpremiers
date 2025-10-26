@@ -731,8 +731,8 @@
         </div>
     </section>
 
-    @include('components.share', ['autoShow' => true, 'autoShowDelay' => 10])
     @include('components.ai')
+     @include('components.share')
     
     <!-- Stats Section -->
     <section class="stats">

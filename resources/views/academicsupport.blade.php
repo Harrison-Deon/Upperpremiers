@@ -94,7 +94,7 @@
     @include('components.whatsapp-link')
     @include('components.footer')
     @include('components.ai')
-    @include('components.share', ['autoShow' => true, 'autoShowDelay' => 10])
+    @include('components.share')
     
     <script>
         // Loading screen

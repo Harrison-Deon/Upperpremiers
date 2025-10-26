@@ -22,6 +22,17 @@ document.addEventListener('DOMContentLoaded', function() {
         link.addEventListener('click', toggleMenu);
     });
     
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function(event) {
+        const servicesDropdown = document.querySelector('.services-dropdown');
+        if (!servicesDropdown.contains(event.target)) {
+            const dropdownContent = document.querySelector('.dropdown-content');
+            if (dropdownContent.style.display === 'grid') {
+                dropdownContent.style.display = 'none';
+            }
+        }
+    });
+    
     // Navbar scroll effect
     window.addEventListener('scroll', function() {
         const navbar = document.querySelector('.navbar');

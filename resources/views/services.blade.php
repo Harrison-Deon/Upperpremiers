@@ -102,7 +102,7 @@
         }
         
         .loading-progress {
-            width: 200px;
+            width: 100%;
             height: 4px;
             background: rgba(212, 175, 55, 0.2);
             border-radius: 2px;
@@ -294,7 +294,7 @@
     @include('components.whatsapp-link')
     @include('components.footer')
     @include('components.ai')
-    @include('components.share', ['autoShow' => true, 'autoShowDelay' => 10])
+     @include('components.share')
     
     <script>
         // Loading screen functionality

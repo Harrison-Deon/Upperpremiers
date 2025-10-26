@@ -37,6 +37,10 @@ Route::get('/reach', function () {
     return view('reach');
 })->name('reach');
 
+Route::get('/onpaper', function () {
+    return view('onpaper');
+})->name('onpaper');
+
 
 Route::get('/admin', function () {
     return view('admin');

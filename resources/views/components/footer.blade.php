@@ -75,10 +75,8 @@
                             <span class="title-underline"></span>
                         </h3>
                         <ul class="column-links">
-                            <li><a href="#" class="column-link">Help with online class</a></li>
-                            <li><a href="#" class="column-link">Essay Writing</a></li>
-                            <li><a href="#" class="column-link">Proofreading and Editing</a></li>
-                            <li><a href="#" class="column-link">Discussion posts</a></li>
+                            <li><a href="/academicsupport" class="column-link">Help with online class</a></li>
+                            <li><a href="/academicsupport" class="column-link">Essay Writing</a></li>
                         </ul>
                     </div>
                     
@@ -88,9 +86,7 @@
                             <span class="title-underline"></span>
                         </h3>
                         <ul class="column-links">
-                            <li><a href="#" class="column-link">About Us</a></li>
-                            <li><a href="#" class="column-link">FAQ Page</a></li>
-                            <li><a href="#" class="column-link">Testimonials</a></li>
+                            <li><a href="/about" class="column-link">About Us</a></li>
                         </ul>
                     </div>
                     
@@ -100,8 +96,7 @@
                             <span class="title-underline"></span>
                         </h3>
                         <ul class="column-links">
-                            <li><a href="#" class="column-link">Live Chat</a></li>
-                            <li><a href="#" class="column-link">Get a Quote</a></li>
+                            <li><a href="/reach" class="column-link">Live Chat</a></li>
                         </ul>
                     </div>
                     
@@ -111,10 +106,7 @@
                             <span class="title-underline"></span>
                         </h3>
                         <ul class="column-links">
-                            <li><a href="#" class="column-link">Terms</a></li>
-                            <li><a href="#" class="column-link">Privacy Policy</a></li>
-                            <li><a href="#" class="column-link">Refund Policy</a></li>
-                            <li><a href="#" class="column-link">Disclaimer</a></li>
+                            <li><a href="/about" class="column-link">Refund Policy</a></li>
                         </ul>
                     </div>
                 </div>
@@ -126,9 +118,7 @@
                 <p>&copy; 2023 UpperPremiers. All rights reserved.</p>
             </div>
             <div class="footer-legal">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-                <a href="#">Cookie Policy</a>
+                <a href="/about">Privacy Policy</a>
             </div>
         </div>
     </div>
